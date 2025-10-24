@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML styling: Gradient background for the full page */
+html {
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+  min-height: 100vh;
+}
+
+/* Body styling: Acts as the card container with fade-in animation */
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #ffffff;
+  color: #2d3436;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  padding: 50px;
+  width: 100%;
+  max-width: 420px;
+  margin: 20px auto;
+  text-align: center;
+  line-height: 1.6;
+  border: 1px solid #f1f2f6;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Headings: Bold and inviting with slide-in animation */
+h2 {
+  margin-bottom: 25px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #2d3436;
+  letter-spacing: -0.5px;
+  animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0.5;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Input fields: Sleek with focus effects and staggered animation */
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 16px 18px;
+  margin: 12px 0;
+  border: 2px solid #dfe6e9;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: #f8f9fa;
+  transition: all 0.3s ease;
+  animation: slideInUp 0.4s ease-out;
+}
+
+input[type="email"] {
+  animation-delay: 0.2s;
+}
+
+input[type="password"] {
+  animation-delay: 0.4s;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #0984e3;
+  background-color: #ffffff;
+  box-shadow: 0 0 8px rgba(9, 132, 227, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Buttons: Primary buttons with hover animations and staggered entry */
+button {
+  width: 100%;
+  padding: 16px;
+  margin: 12px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  animation: slideInUp 0.5s ease-out;
+}
+
+#signUp-btn,
+#signIn-btn {
+  animation-delay: 0.6s;
+}
+
+#logout-btn {
+  animation-delay: 0.2s;
+}
+
+#google-btn {
+  animation-delay: 0.8s;
+}
+
+#signUp-btn,
+#signIn-btn,
+#logout-btn {
+  background: linear-gradient(135deg, #0984e3 0%, #74b9ff 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(9, 132, 227, 0.3);
+}
+
+#signUp-btn:hover,
+#signIn-btn:hover,
+#logout-btn:hover {
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 20px rgba(9, 132, 227, 0.4);
+}
+
+#google-btn {
+  background-color: #ffffff;
+  color: #2d3436;
+  border: 2px solid #dfe6e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-weight: 500;
+}
+
+#google-btn:hover {
+  background-color: #f8f9fa;
+  border-color: #0984e3;
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#google-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Paragraphs and links: Subtle and clickable with animation */
+p {
+  margin: 18px 0;
+  font-size: 14px;
+  color: #636e72;
+  /* animation: fadeIn 0.5s ease-out; */
+  animation-delay: 1s;
+}
+
+a {
+  color: #0984e3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #74b9ff;
+  text-decoration: underline;
+}
+
+/* Welcome page specific styling: Personalized greeting with animation */
+#welcome-page {
+  text-align: center;
+  animation: bounceIn 0.8s ease-out;
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+#user-email {
+  color: #0984e3;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* Responsive design: Mobile-friendly */
+@media (max-width: 480px) {
+  body {
+    padding: 30px 20px;
+    max-width: 90%;
+    margin: 10px auto;
+  }
+  
+  h2 {
+    font-size: 26px;
+  }
+  
+  input[type="email"],
+  input[type="password"],
+  button {
+    padding: 14px;
+    font-size: 15px;
+  }
+}
